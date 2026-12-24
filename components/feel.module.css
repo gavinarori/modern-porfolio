@@ -1,0 +1,25 @@
+.picker { display: flex; width: fit-content; max-width: 100%; overflow-x: auto; margin-inline: auto; padding: 4px; border-radius: 99px; background: var(--wash); scrollbar-width: none; }
+.picker button { flex: none; min-height: 40px; padding: 8px 18px; border: 0; border-radius: 99px; background: none; color: var(--mute); font-size: 15px; font-weight: 500; cursor: pointer; transition: background var(--quick), color var(--quick); }
+.picker button:hover { color: var(--ink); }
+.picker button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+.stage { margin-top: 24px; border-radius: 28px; background: var(--wash); overflow: hidden; }
+.scene { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: clamp(24px, 4vw, 56px); padding: clamp(24px, 4vw, 56px); }
+.title { font-size: clamp(38px, 5vw, 72px); font-weight: 600; line-height: 1.02; letter-spacing: -0.042em; }
+.title [style] { display: inline-block; white-space: pre; }
+.sub { margin-top: 16px; color: var(--mute); }
+.buy { display: inline-block; margin-top: 24px; padding: 11px 22px; border-radius: 99px; background: #ff9d3c; color: #1d1d1f; font-weight: 500; }
+.photo { position: relative; aspect-ratio: 5 / 4; border-radius: 20px; overflow: hidden; }
+.photo img { object-fit: cover; }
+
+.scene [style*="--i"] { opacity: 0; }
+.stage[data-seen] .scene [style*="--i"] { animation: arrive var(--f-time) var(--f-ease) calc(var(--i) * var(--f-gap)) both; }
+@keyframes arrive { from { opacity: 0; transform: translateY(var(--f-far)); filter: blur(var(--f-blur)); } to { opacity: 1; transform: none; filter: none; } }
+@media (prefers-reduced-motion: reduce) { .scene [style*="--i"] { opacity: 1; } .stage[data-seen] .scene [style*="--i"] { animation: none; } }
+
+.values { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 40px; margin-top: 22px; font-size: 15px; color: var(--mute); }
+.values strong { color: var(--ink); font-weight: 600; }
+.values dl { display: flex; flex-wrap: wrap; gap: 6px 24px; font-variant-numeric: tabular-nums; }
+.values dl div { display: flex; gap: 7px; }
+.values dd { color: var(--ink); min-width: 4em; }
+@media (max-width: 760px) { .scene { grid-template-columns: 1fr; } .photo { order: -1; } .stage { border-radius: 20px; } }

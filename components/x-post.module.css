@@ -1,0 +1,9 @@
+.post { position: relative; }
+.words { display: grid; align-content: start; gap: 14px; min-height: 100%; padding: 24px 26px 22px; border-radius: 20px; background: var(--wash); }
+.who { display: grid; font-size: 16px; line-height: 1.35; }
+.who strong { font-weight: 600; }
+.who span { color: var(--mute); }
+.text { font-size: 21px; line-height: 1.38; letter-spacing: -0.02em; }
+.words a { font-size: 16px; }
+.slot { position: relative; }
+.slot :global(.twitter-tweet) { margin: 0 !important; max-width: none !important; }

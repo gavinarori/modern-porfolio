@@ -1,0 +1,9 @@
+/* Shared by the inner pages */
+.top { padding-block: clamp(56px, 8vw, 116px) clamp(40px, 5vw, 72px); }
+.top > * { max-width: 13em; }
+.top :global(.lead) { max-width: 32em; margin-top: 22px; }
+.top :global(.links) { max-width: none; margin-top: 28px; }
+.center { text-align: center; }
+.center > * { margin-inline: auto; }
+.center :global(.links) { justify-content: center; }
+.after { padding-bottom: var(--chapter); }

@@ -1,0 +1,24 @@
+.art, .demo { background: var(--wash); border-radius: 28px; }
+.art { display: grid; place-items: center; padding: clamp(28px, 7vw, 96px); }
+.art svg { max-width: 760px; }
+.demo { padding: clamp(24px, 5vw, 72px) clamp(20px, 9vw, 140px); --chip: var(--tile); }
+.note { max-width: 46em; margin: 18px auto 0; text-align: center; font-size: 15px; line-height: 1.5; color: var(--mute); }
+
+.body { display: grid; gap: clamp(64px, 8vw, 116px); padding-block: var(--chapter); }
+.body section { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 20px clamp(28px, 5vw, 80px); }
+.body h2 { font-size: clamp(28px, 2.8vw, 38px); line-height: 1.12; letter-spacing: -0.033em; }
+.problem { font-size: clamp(21px, 2vw, 28px); line-height: 1.36; letter-spacing: -0.022em; font-weight: 500; }
+.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 34px clamp(28px, 4vw, 56px); }
+.how dt { font-weight: 600; font-size: 19px; letter-spacing: -0.018em; }
+.how dd { margin-top: 6px; color: var(--mute); }
+.points { display: grid; }
+.points li { padding: 16px 0; border-top: 1px solid var(--line); max-width: 46em; }
+.points li:first-child { border-top: 0; padding-top: 4px; }
+.stack { padding-top: 4px; font-size: 19px; color: var(--mute); }
+
+.next { padding-bottom: var(--chapter); }
+.next a { display: block; padding: clamp(32px, 5vw, 64px); border-radius: 28px; background: var(--wash); text-align: center; }
+.next span { display: block; color: var(--mute); }
+.next strong { display: block; margin-top: 4px; font-size: clamp(32px, 4.4vw, 60px); font-weight: 600; line-height: 1.06; letter-spacing: -0.038em; transition: color var(--quick); }
+.next a:hover strong { color: var(--blue); }
+@media (max-width: 860px) { .body section { grid-template-columns: 1fr; } .art, .demo, .next a { border-radius: 20px; } }

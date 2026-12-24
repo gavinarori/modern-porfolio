@@ -1,0 +1,8 @@
+.more { padding-top: var(--chapter); }
+.more h2 { font-size: clamp(30px, 3.6vw, 48px); }
+.more ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 36px clamp(28px, 4vw, 56px); margin-top: 36px; }
+.more li { position: relative; }
+.more h3 { font-size: 21px; }
+.more h3 a { color: var(--blue); }
+.more h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.more p { margin-top: 6px; color: var(--mute); max-width: 22em; }

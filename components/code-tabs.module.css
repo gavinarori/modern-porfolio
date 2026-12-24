@@ -1,0 +1,6 @@
+.tabs { margin-top: 24px; }
+.tabs [role="group"] { display: inline-flex; padding: 3px; border-radius: 99px; background: var(--wash); }
+.tabs button { min-height: 38px; padding: 6px 16px; border: 0; border-radius: 99px; background: none; color: var(--mute); font-size: 15px; font-weight: 500; cursor: pointer; }
+.tabs button:hover { color: var(--ink); }
+.tabs button[aria-pressed="true"] { background: var(--tile); color: var(--ink); box-shadow: 0 1px 4px rgb(0 0 0 / 0.12); }
+.tabs pre { margin-top: 12px; }

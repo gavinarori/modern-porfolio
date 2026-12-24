@@ -1,0 +1,9 @@
+.footer { background: var(--wash); }
+.contact { padding-block: clamp(88px, 11vw, 160px); text-align: center; }
+.contact h2 { font-size: clamp(48px, 7vw, 100px); line-height: 1; letter-spacing: -0.045em; }
+.contact p { margin: 20px auto 0; max-width: 34em; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 32px; }
+.base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; padding-block: 24px 32px; border-top: 1px solid var(--line); font-size: 14px; color: var(--mute); }
+.base ul { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.base a { display: inline-block; padding: 5px 0; }
+.base a:hover { color: var(--ink); }

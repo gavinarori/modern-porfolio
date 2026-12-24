@@ -1,0 +1,14 @@
+.track { --edge: max(var(--gutter), (100vw - var(--wide)) / 2); display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge); padding-inline: var(--edge); scrollbar-width: none; }
+.track::-webkit-scrollbar { display: none; }
+.track li { flex: none; width: min(900px, 86vw); scroll-snap-align: start; }
+.track a { display: block; border-radius: 28px; }
+.frame { position: relative; display: block; aspect-ratio: 1920 / 1001; border-radius: 28px; overflow: hidden; background: var(--wash); }
+.frame img { object-fit: cover; object-position: top; transition: transform 1200ms var(--ease); }
+.track a:hover .frame img { transform: scale(1.025); }
+.caption { display: block; margin-top: 18px; max-width: 34em; color: var(--mute); }
+.caption strong { color: var(--ink); font-weight: 600; }
+.controls { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+.controls button { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: color-mix(in srgb, var(--ink) 14%, transparent); cursor: pointer; transition: opacity var(--quick), transform var(--quick) var(--ease); }
+.controls button:active { transform: scale(0.94); }
+.controls button:disabled { opacity: 0.35; cursor: default; }
+@media (max-width: 700px) { .track { gap: 14px; } .track a, .frame { border-radius: 18px; } }

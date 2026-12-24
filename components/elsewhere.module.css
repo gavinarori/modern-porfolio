@@ -1,0 +1,8 @@
+.part { padding-top: var(--chapter); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 32px; margin-bottom: 32px; }
+.head h2 { font-size: clamp(30px, 3.4vw, 46px); }
+.posts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 20px; align-items: start; }
+.videos li { border-top: 1px solid var(--line); }
+.videos li:last-child { border-bottom: 1px solid var(--line); }
+.videos a { display: block; padding: 22px 0; font-size: clamp(20px, 1.8vw, 25px); font-weight: 500; line-height: 1.25; letter-spacing: -0.026em; transition: color var(--quick); }
+.videos a:hover { color: var(--blue); }
