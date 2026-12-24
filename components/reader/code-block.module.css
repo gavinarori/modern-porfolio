@@ -1,0 +1,4 @@
+.code { position: relative; }
+.code button { position: absolute; top: 10px; right: 10px; min-height: 34px; padding: 0 13px; border: 0; border-radius: 10px; background: var(--tile); box-shadow: 0 0 0 1px var(--edge); font: 500 14px/1 var(--text); letter-spacing: -0.006em; cursor: pointer; transition: opacity var(--quick); }
+.code button:active { transform: scale(0.96); }
+@media (hover: hover) { .code button { opacity: 0; } .code:hover button, .code button:focus-visible { opacity: 1; } }

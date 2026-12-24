@@ -1,0 +1,5 @@
+.bar { position: fixed; z-index: 45; display: flex; transform: translate(-50%, -100%); padding: 4px; border-radius: 14px; background: var(--ink); color: var(--paper); font-size: 15px; box-shadow: 0 12px 32px -8px rgb(0 0 0 / 0.4); animation: pop 260ms var(--ease); }
+.bar[data-below] { transform: translate(-50%, 0); }
+.bar :is(button, a) { display: grid; place-items: center; min-height: 40px; padding: 0 13px; border: 0; border-radius: 10px; background: none; white-space: nowrap; cursor: pointer; }
+.bar :is(button, a):hover { background: color-mix(in srgb, var(--paper) 18%, transparent); }
+@keyframes pop { from { opacity: 0; scale: 0.94; } }

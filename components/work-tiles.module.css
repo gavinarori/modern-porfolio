@@ -1,0 +1,17 @@
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.tile, .live { position: relative; background: var(--tile); border-radius: 28px; padding: clamp(26px, 3.2vw, 44px); }
+.tile { display: flex; flex-direction: column; justify-content: space-between; gap: clamp(28px, 4vw, 56px); }
+.live { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 80px); }
+/* A last tile with no neighbour takes the whole row. */
+.tile:last-child:nth-child(even) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; }
+.name { font-size: clamp(26px, 2.5vw, 34px); line-height: 1.12; letter-spacing: -0.032em; font-weight: 600; }
+.words p { margin-top: 10px; max-width: 27em; font-size: clamp(17px, 1.35vw, 19px); line-height: 1.45; color: var(--mute); }
+.words p + p { font-size: 15px; }
+.more { display: inline-block; margin-top: 8px; padding: 8px 0; }
+.site { position: relative; z-index: 1; display: inline-block; margin-top: 8px; padding: 8px 0; }
+.tile .name a::after { content: ""; position: absolute; inset: 0; border-radius: 28px; }
+.tile .art { transition: transform 900ms var(--ease); }
+.tile:hover .art { transform: translateY(-6px); }
+.name a:focus-visible { outline: none; }
+.tile:has(a:focus-visible) { outline: 3px solid var(--blue); outline-offset: 3px; }
+@media (max-width: 860px) { .tiles, .live, .tile:last-child:nth-child(even) { grid-template-columns: minmax(0, 1fr); } .tile, .live { border-radius: 22px; } }

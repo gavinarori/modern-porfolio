@@ -1,0 +1,7 @@
+.end { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 22px; padding-block: clamp(64px, 7vw, 96px) var(--chapter); }
+.face { width: 72px; height: 72px; border-radius: 50%; }
+.face img { object-position: 50% 22%; }
+.end p + p { margin: 10px 0 24px; }
+.end strong { font-weight: 600; }
+.next { font-size: clamp(30px, 3.6vw, 48px); margin-bottom: 40px; }
+@media (max-width: 600px) { .end { grid-template-columns: 1fr; } }

@@ -1,0 +1,9 @@
+.contents { font-size: 14px; line-height: 1.4; letter-spacing: -0.006em; }
+.wide p { font-weight: 600; padding: 4px 0 8px; }
+.contents a { display: block; padding: 6px 0; color: var(--mute); transition: color var(--quick); }
+.contents a:hover { color: var(--ink); }
+.contents a[aria-current] { color: var(--blue); }
+.narrow { display: none; border-block: 1px solid var(--line); font-size: 16px; }
+.narrow summary { font-weight: 600; padding: 14px 0; cursor: pointer; }
+.narrow nav { padding-bottom: 14px; }
+@media (max-width: 1140px) { .wide { display: none; } .narrow { display: block; } }

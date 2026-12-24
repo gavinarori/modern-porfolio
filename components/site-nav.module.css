@@ -1,0 +1,31 @@
+.bar { position: sticky; top: 0; z-index: 40; color: var(--ink); background: var(--glass); transition: background 400ms, color 400ms; -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
+.inner { width: min(100% - 2 * var(--gutter), var(--wide)); height: 56px; margin-inline: auto; display: flex; align-items: center; gap: 32px; font-size: 15px; letter-spacing: -0.008em; }
+.name { font-weight: 600; margin-right: auto; padding: 10px 0; font-size: 17px; letter-spacing: -0.018em; }
+.links { display: flex; gap: 30px; }
+.links a { color: var(--mute); padding: 12px 0; transition: color var(--quick); }
+.links a:hover, .links a[aria-current] { color: var(--ink); }
+.contact { background: var(--ink); color: var(--paper); border-radius: 99px; padding: 7px 16px; font-weight: 500; transition: opacity var(--quick); }
+.contact:hover { opacity: 0.86; }
+
+.bar:global(.dark) { background: var(--glass); }
+.tools { display: flex; align-items: center; gap: 2px; margin: 0 -14px; }
+
+.search { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.search:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+
+.toggle { display: none; }
+.menu { border: 0; margin: 0; padding: 0; }
+.menu:popover-open { position: fixed; inset: 56px 0 0 0; width: 100%; height: calc(100dvh - 56px); max-width: none; max-height: none; background: var(--paper); padding: 20px var(--gutter); }
+.menu nav { display: grid; }
+.menu a { font-size: 34px; font-weight: 600; letter-spacing: -0.034em; padding: 12px 0; color: var(--ink); }
+
+@media (max-width: 700px) {
+  .links, .contact { display: none; }
+  .inner { gap: 0; }
+  .tools { margin: 0; }
+  .toggle { display: grid; gap: 7px; align-content: center; justify-items: center; width: 44px; height: 44px; margin-right: -11px; background: none; border: 0; cursor: pointer; }
+  .toggle span { width: 19px; height: 1.6px; border-radius: 2px; background: var(--ink); transition: transform var(--quick) var(--ease); }
+  .bar:has(.menu:popover-open) .toggle span:first-child { transform: translateY(4.3px) rotate(45deg); }
+  .bar:has(.menu:popover-open) .toggle span:last-child { transform: translateY(-4.3px) rotate(-45deg); }
+  .bar:has(.menu:popover-open), .bar:global(.dark):has(.menu:popover-open) { background: var(--paper); }
+}

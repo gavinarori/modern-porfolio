@@ -1,0 +1,22 @@
+.demo { min-width: 0; }
+.nodes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.nodes li { padding: 13px 16px 14px; border-radius: 16px; background: var(--chip, var(--wash)); line-height: 1.25; font-size: 15px; color: var(--mute); transition: background 400ms, color 400ms; }
+.nodes strong { display: block; font-size: 19px; font-weight: 600; color: var(--ink); transition: color 400ms; }
+.nodes [data-role="Leading"] { background: var(--ink); color: var(--paper); }
+.nodes [data-role="Leading"] strong { color: var(--paper); }
+.nodes [data-role="Down"] { background: var(--blush); color: var(--red); }
+.nodes [data-role="Down"] strong { color: var(--red); }
+
+.jobs { display: grid; grid-template-columns: repeat(20, 1fr); gap: clamp(5px, 0.8vw, 10px); margin-top: 22px; }
+.jobs i { aspect-ratio: 1; border-radius: 32%; background: var(--faint); transition: background 260ms, transform 420ms var(--ease); }
+.jobs [data-state="queued"] { background: var(--tint); }
+.jobs [data-state="running"] { background: var(--fill); transform: scale(1.16); }
+.jobs [data-state="completed"] { background: var(--ink); }
+.jobs [data-state="retry"] { background: none; box-shadow: inset 0 0 0 2.5px var(--blue); }
+.jobs [data-state="dlq"] { background: var(--red); }
+
+.status { margin-top: 20px; min-height: 3.1em; font-size: 15px; line-height: 1.5; color: var(--mute); max-width: 44em; }
+.actions { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.log { margin-top: 24px; min-height: 172px; font-size: 15px; line-height: 1.45; }
+.log li { display: grid; grid-template-columns: 58px 1fr; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); }
+.log span { color: var(--mute); font-variant-numeric: tabular-nums; }
